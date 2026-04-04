@@ -1,0 +1,19 @@
+# PHP & environment files
+.env
+config.php
+
+# XAMPP / server files
+*.log
+*.sql
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependencies
+vendor/
+node_modules/
