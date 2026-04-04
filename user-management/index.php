@@ -1,5 +1,5 @@
 <?php
-//version 2.0 
+//version 3.0 
 session_start();
 // Redirect based on session
 if (!empty($_SESSION['user_id'])) {
